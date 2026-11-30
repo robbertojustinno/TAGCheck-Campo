@@ -4,6 +4,7 @@ const CONTEXT_KEY = 'tagcheck_campo_active_context_v2';
 const TOKEN_KEY = 'tagcheck_campo_session_token_v2';
 const DEFAULT_API = 'https://tagcheck-fase2-hml-api.onrender.com';
 const ALLOWED_ADMIN_ORIGINS = new Set([
+  'https://tagcheck.com.br',
   'https://tagcheck-fase2-hml-admin.onrender.com',
   'http://localhost',
   'http://127.0.0.1'

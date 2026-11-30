@@ -1,6 +1,6 @@
-const CACHE_NAME = 'tagcheck-campo-offline-20261116-login-wake';
+const CACHE_NAME = 'tagcheck-campo-offline-20261130-admin-origin';
 const ASSETS = [
-  './', './index.html', './styles.css', './styles.css?v=20261104-complete', './app.js', './app.js?v=20261116-login-wake', './locale.js?v=20261116-login-msg',
+  './', './index.html', './styles.css', './styles.css?v=20261104-complete', './app.js', './app.js?v=20261130-admin-origin', './locale.js?v=20261116-login-msg',
   './manifest.webmanifest', './public/logo.png', './public/favicon.png'
 ];
 
